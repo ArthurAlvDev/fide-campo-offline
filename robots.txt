@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fide.olacdev.com/sitemap.xml

@@ -15,6 +15,15 @@
     footer { text-align: center; padding: 24px 16px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--border); }
     footer a { color: var(--primary); font-weight: 600; text-decoration: none; }
   </style>
+  <meta name="description" content="Coleta offline de danos em desastres FIDE/COBRADE." />
+  <link rel="canonical" href="https://fide.olacdev.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="OlacDev" />
+  <meta property="og:title" content="FIDE Campo Offline — OlacDev" />
+  <meta property="og:description" content="Coleta offline de danos em desastres FIDE/COBRADE." />
+  <meta property="og:url" content="https://fide.olacdev.com/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"FIDE Campo Offline","description":"Coleta offline de danos em desastres FIDE/COBRADE.","url":"https://fide.olacdev.com/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (navegador)","inLanguage":"pt-BR","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Person","name":"Arthur Alves","url":"https://olacdev.com/"},"publisher":{"@type":"Organization","name":"OlacDev","url":"https://olacdev.com/"}}</script>
 </head>
 <body>
   <main>
@@ -26,7 +35,7 @@
     <button id="save" type="button">Gerar Registro FIDE</button>
     <section id="out" aria-live="polite"></section>
   </main>
-  <footer>Made by <a href="https://olacdev.com/" target="_blank" rel="noopener noreferrer">OlacDev</a> · <small class="versao-site">V 1.000.002</small></footer>
+  <footer>Made by <a href="https://olacdev.com/" target="_blank" rel="noopener noreferrer">OlacDev</a> · <small class="versao-site">V 1.001.002</small></footer>
   <script type="module">
     import { buildFideRecord } from './app.js';
     document.getElementById('save').addEventListener('click', () => {
